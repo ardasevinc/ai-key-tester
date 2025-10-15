@@ -10,9 +10,9 @@ class OpenAITester(ProviderTester):
 
     MODELS = [
         "gpt-5-mini",
+        "gpt-4.1-mini",
         "gpt-4o",
         "gpt-4o-mini",
-        "gpt-3.5-turbo",
     ]
 
     TEST_PROMPT = "Say 'Hello, World!' to confirm you're working."
