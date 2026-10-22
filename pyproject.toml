@@ -13,3 +13,4 @@ ai-key-tester = "ai_key_tester.__main__:main"
 
 [tool.uv]
 package = true
+constraint-dependencies = ["certifi>=2026.10.19"]
